@@ -1,3 +1,5 @@
+> **Support independent research (one-time or monthly):** [Sponsor on GitHub Sponsors](https://github.com/sponsors/staccDOTsol)
+
 # Induced Saturation of V_3 and Lambda_3 (Standalone Lean 4.37.1)
 
 A standalone, zero-import, zero-Mathlib Lean `4.37.1` proof improving the lower bound on the induced poset saturation numbers of `V_3` and its order dual `Lambda_3`:
