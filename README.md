@@ -17,9 +17,10 @@ The poset `V_3` has 4 elements `{a, b, c, d}` with `a < b`, `a < c`, `a < d`, an
 | Ferrara et al. (2017, `arXiv:1701.03010`) | `log2(n)` | `2n` |
 | Freschi, Piga, Sharifzadeh, Treglown (2022/2023, `arXiv:2207.03974`) | `2 * sqrt(n)` | `2n` |
 | Brownlie and Jaffe (July 2025, `arXiv:2507.08353v2`) | `n / 2` | `2n` |
+| Janzer (remark in `arXiv:2509.10294v1`, Sep 2025) | `n + 1` (for all `V_k`, `k >= 2`) | `2n` |
 | **This repository (Lean 4.37.1)** | **`n + 2` for all `n >= 2` (`2n` if `empty in F`, `n >= 1`)** | **`2n`** |
 
-This strictly more than doubles the best prior lower bound (`n + 2` vs `n / 2`, a `> 2x` improvement for every `n >= 2`).
+This strictly improves both Brownlie and Jaffe (`n + 2` vs `n / 2`, `> 2x` for every `n >= 2`) and Janzer's remark in `arXiv:2509.10294v1` (`n + 2` vs `n + 1`, plus exact `2n` whenever `empty in F`).
 
 **Open question:** Determining whether `sat*(n, V_3) = 2n` holds for all `V_3`-saturated families when `empty not in F` remains open.
 
